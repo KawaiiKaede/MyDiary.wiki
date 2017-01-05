@@ -8,7 +8,7 @@ mkdir　xxx
 1.b 作成したファイルに移動  
 cd　xxx  
   
-1.c ユーザ設定
+1.c ユーザ設定  
 $ git config --global user."ユーザ名"  
 $ git config --global user."メールアドレス"  
   
