@@ -3,7 +3,7 @@ xxx = 任意名称
   
   
 1.a ファイルの作成  
-　mkdir　xxx  
+mkdir　xxx  
 
 1.b 作成したファイルに移動  
 cd　xxx  
