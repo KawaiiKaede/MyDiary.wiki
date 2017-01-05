@@ -7,7 +7,8 @@ git add xxx
 git commit -m "コメント"  
   
 2.c 追加されたかの確認  
-git status
+git status  
+  
 -------------------------------- 
 2.d ブランチの確認  
 git branch -a  
