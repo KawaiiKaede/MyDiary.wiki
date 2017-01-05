@@ -1,0 +1,1 @@
+[次へ ](https://github.com/KawaiiKaede/MyDiary.wiki.git)
